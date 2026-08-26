@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="YZS 的个人网站，展示个人介绍、项目经历与联系方式。">
+  <meta name="theme-color" content="#090d18">
+  <title>YZS · 个人网站</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="glow glow-one" aria-hidden="true"></div>
+  <div class="glow glow-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="返回首页"><span>Y</span>YZS</a>
+    <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false"><i></i><i></i></button>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="#about">关于我</a><a href="#projects">项目</a><a href="#experience">经历</a><a class="nav-contact" href="#contact">联系我</a>
+    </nav>
+  </header>
+  <main>
+    <!-- EDIT 1: 首页介绍。修改姓名、定位、简介和状态。 -->
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span>Hello, welcome to my space</p>
+        <h1>你好，我是 <em>YZS</em>。</h1>
+        <p class="hero-intro">一名关注产品体验与技术实现的创作者，本科是数学类的专业。这里用于展示我的项目、经历和正在探索的事情。</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">查看我的项目 <b>↗</b></a><a class="button ghost" href="#contact">和我聊聊</a></div>
+        <div class="hero-meta"><span><i></i>接受新的合作机会</span><span>Based in China</span></div>
+      </div>
+      <div class="hero-visual reveal" aria-label="YZS 个人标识">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="portrait-card"><small>PERSONAL SITE · 2026</small><strong>YZS</strong><p>Think. Build. Repeat.</p></div>
+        <div class="floating-note note-top">01 / 创造</div><div class="floating-note note-bottom">保持好奇</div>
+      </div>
+    </section>
+    <!-- EDIT 2: 关于我。修改个人介绍和三项能力。 -->
+    <section class="section about" id="about">
+      <div class="section-heading reveal"><p class="section-index">01 / ABOUT</p><h2>不只是完成任务，<br>更在意创造真正有用的东西。</h2></div>
+      <div class="about-grid">
+        <div class="about-copy reveal"><p>我喜欢把模糊的想法转化成清晰、可使用的产品。从理解问题、设计方案，到动手实现和持续迭代，我享受整个创造过程。</p><p>目前关注 Web 开发、人工智能与数字产品设计，也会在这里分享个人项目和新的尝试。</p></div>
+        <div class="skill-list reveal"><div><span>01</span><strong>人工智能算法</strong><small>Product Thinking</small></div><div><span>02</span><strong>产品思考与开发</strong><small>Web Development</small></div><div><span>03</span><strong>网页与程序开发</strong><small>Artificial Intelligence</small></div></div>
+      </div>
+    </section>
+    <!-- EDIT 3: 项目经历。复制一个 project-card 区块即可增加项目。 -->
+    <section class="section projects" id="projects">
+      <div class="section-heading heading-row reveal"><div><p class="section-index">02 / SELECTED WORK</p><h2>一些近期项目</h2></div><p>以下内容只是简要介绍，后续希望详细了解的，可以点击详情或者直接联系我。</p></div>
+      <div class="project-grid">
+        <article class="project-card featured reveal">
+          <div class="project-visual visual-one"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-content"><span>YZS LAB</span><strong>让灵感<br>更快发生</strong><div class="mock-lines"><i></i><i></i><i></i></div></div></div></div>
+          <div class="project-info"><div><small>WEB PRODUCT · 2026</small><h3>Video Generation</h3></div><p>一个加速视频生成模型的算法优化项目记录。</p><b>↗</b></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-two"><div class="phone"><span>FOCUS</span><strong>24:18</strong><i></i></div></div>
+          <div class="project-info"><div><small>MOBILE CONCEPT · 2026</small><h3>Chatbot</h3></div><p>一个更侧重于关注用户情绪的人工智能客服。</p><b>↗</b></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-three"><div class="data-card"><span>WEEKLY ACTIVITY</span><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><strong>+28.4%</strong></div></div>
+          <div class="project-info"><div><small>DATA DASHBOARD · 2025</small><h3>Game Analytics</h3></div><p>一个用于采集与分析大型游戏的游戏数据的工具。</p><b>↗</b></div>
+        </article>
+      </div>
+    </section>
+    <!-- EDIT 4: 经历时间线。复制一个 timeline-item 区块即可增加经历。 -->
+    <section class="section experience" id="experience">
+      <div class="section-heading reveal"><p class="section-index">03 / EXPERIENCE</p><h2>经历与方向</h2></div>
+      <div class="timeline reveal"><div class="timeline-item"><span>现在</span><div><strong>独立学习与创作</strong><p>学习与掌握数学工具与AI发展的内在关联。探索 Web、AI 与个人产品，持续制作可用的数字作品。学习与尝试去做人工智能算法。</p></div><small>Independent</small></div><div class="timeline-item"><span>2025</span><div><strong>项目实践</strong><p>从需求、设计到开发，完成多个小型项目与创意实验。</p></div><small>Projects</small></div><div class="timeline-item"><span>未来</span><div><strong>期待新的可能</strong><p>寻找有挑战、有价值，也能与优秀伙伴共同成长的机会。</p></div><small>Next Chapter</small></div></div>
+    </section>
+    <!-- EDIT 5: 联系方式。把示例邮箱替换为真实邮箱。 -->
+    <section class="section contact" id="contact">
+      <div class="contact-card reveal"><p class="section-index">04 / CONTACT</p><h2>有想法？<br>一起把它变成现实。</h2><p>无论是项目合作、工作机会，还是简单交流，都欢迎联系我。</p><a class="button light" href="mailto:yezhanshuo91@gmail.com">yezhanshuo91@gmail.com <b>↗</b></a><div class="contact-decoration" aria-hidden="true">YZS</div></div>
+    </section>
+  </main>
+  <!-- EDIT 6: 页脚社交链接。将 # 替换为你的真实主页地址。 -->
+  <footer class="site-footer"><a class="brand" href="#home"><span>Y</span>YZS</a><p>© <span id="year"></span> YZS. Built with curiosity.</p><div><a href="https://github.com/yezhanshuo91-arch">GitHub</a><a href="https://www.xiaohongshu.com/user/profile/5ca6a46e0000000011001086?xsec_token=YBJG0iA-TEUMLhlhrrNof_25T8YeXv4uM9W2TR01-xByI=&xsec_source=app_share&xhsshare=CopyLink&appuid=5ca6a46e0000000011001086&apptime=1784450359">RedNote</a><a href="#">WeChat18899828772</a></div></footer>
+</body>
+</html>
