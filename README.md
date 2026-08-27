@@ -1,4 +1,4 @@
-# YZS Personal Site · GitHub Pages
+﻿# YZS Personal Site · GitHub Pages
 
 这是 YZS 个人网站的 GitHub Pages 发布版本。
 
@@ -26,3 +26,8 @@ python -m http.server 8080
 ## 与原站的关系
 
 原站目录 `C:\Users\13945\yzs-personal-site` 的页面和 Vercel 配置保持不变。本目录只是用于 GitHub Pages 的独立副本。
+
+## 一键发布
+
+修改网站后，双击 publish-yzs.cmd 即可自动提交、推送并发布。
+
